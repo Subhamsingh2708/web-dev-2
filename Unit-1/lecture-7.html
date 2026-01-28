@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event propagation</title>
+</head>
+<style>
+    #outer{
+        background-color: aquamarine;
+        width: 400px;
+        height: 400px;
+    }
+    #middle{
+        background-color: bisque;
+        height: 600px;
+        width: 600px;
+    }
+    
+  
+</style>
+<body>
+    <div id="outer"></div> 
+       <div id="middle"></div> 
+         <button id="inner"></button> 
+
+    <script>
+    let outer = document.querySelector('#outer')
+    let middle= document.querySelector('#middle')
+    let inner = document.querySelector("#inner")
+    outer.addEventListener('click', function(event){
+        event.stopPropagation()
+        alert('Outer div')
+    },true)
+    middle.addEventListener('click', function(){
+        alert('Middle div')
+    },true)
+    inner.addEventListener('click', function(){
+        alert('Inner div')
+    },true)
+    
+    </script>
+</body>
+</html>

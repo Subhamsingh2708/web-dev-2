@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+   div{
+    background-color: red;
+   }
+</style>
+<body>
+    <div>Hello</div>
+    <input  type="text" name="" id="">
+    <script>
+        let box = document.querySelector('div')
+        let input = document.querySelector('input')
+        input.addEventListener('keyup', function ()// keydown wors for pressing the key while keyup works for releasing thekey
+     {
+        console.log("Key press")
+    })
+    </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container1{
+            width:100px;
+            height:100px;
+            color:red;
+            background-color: aqua;
+        }
+        .container3{
+            width:200px;
+            height:150px;
+            color:blueviolet;
+            background-color: black;
+        }
+        </style>
+</head>
+<body>
+    <span>Hii KR MANGALAM</span>
+    <button class="btn1">Add Style</button>
+    <button class="btn2">Remove style</button>
+    <button class="btn3">Change style</button>
+    <button class="btn4">Removechanged styles</button>
+    <script>
+        let box = document.querySelector('span')
+        let button1 = document.querySelector('.btn1')
+        let button2 = document.querySelector('.btn2')
+        let button3 = document.querySelector('.btn3')
+        let button4 = document.querySelector('.btn4')
+        function addstyles(){
+            box.classList.add('container1')
+        }
+        function removestyles(){
+            box.classList.remove('container1')
+        }
+        function changestyles(){
+            box.classList.add('container3')
+        }
+        function removechangestyles(){
+            box .classList.remove('container3')
+        }
+        button1.addEventListener('click',addstyles)
+        button2.addEventListener('click',removestyles)
+        button3.addEventListener('click',changestyles)
+        button4.addEventListener('click',removechangestyles)
+    </script>
+    
+</body>
+</html>

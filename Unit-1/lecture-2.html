@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="heading" >HII STUDENTS GD GOENKA</h1>
+    <h2 class="headclass">HII STUDENTS KRMU</h2>
+    <h1 class="headclass">IIT DELhi</h1>
+    
+    <script>
+        // Manipulating data with id
+        let head = document.getElementbyID("heading")
+        console.log(head)
+        // Manipulating Data with classname
+        let head1 = document.getElementByClassName("headclass")
+        console.log(head1)
+        // Manipulating DAtA with TAg name
+        let head2 = document.getElementByTagName('h2')
+        console.log(head2)
+        let head3 = document.querySelectorAll('h1')
+        console.log(head3)
+        // Using queryselector for selecting 
+        let head4 = document.querySelector('.headclass') 
+        head4.style.color = "red"
+        console.log(head4)
+
+
+
+    </script>
+         
+</body>
+</html>
